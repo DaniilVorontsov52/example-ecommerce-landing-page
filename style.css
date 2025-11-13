@@ -1,0 +1,183 @@
+.cont {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	padding: 12px;
+}
+
+.box1 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 45%;
+}
+
+.box2 {
+	display: flex;
+	flex-direction: column;
+	width: 45%;
+}
+
+.photo1 {
+	padding: 20px;
+}
+
+.image {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	width: 63%;
+}
+
+.photos:hover {
+	backface-visibility: hidden;
+	opacity: 0.3;
+}
+
+.ots {
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	width: 60%;
+}
+
+.txt1 {
+	color: #69707d;
+	font-family: sans-serif;
+	font-weight: bold;
+}
+
+.txt2 {
+	font-family: sans-serif;
+	font-weight: bold;
+}
+
+.txt3 {
+	color: #69707d;
+	font-family: sans-serif;
+	line-height: 30px;
+}
+
+.prix {
+	display: flex;
+	flex-direction: row;
+	font-family: sans-serif;
+}
+
+.prix1 {
+	display: flex;
+	flex-direction: column;
+	font-family: sans-serif;
+	padding: 0px 10px;
+	height: 70%;
+}
+
+.prix2 {
+	display: flex;
+	flex-direction: column-reverse;
+	height: 80%;
+}
+
+.proc {
+	background-color: black;
+	color: white;
+	font-weight: bold;
+	font-family: sans-serif;
+	font-size: large;
+	border-radius: 4px;
+	padding: 12px 12px;
+}
+
+.prix3 {
+	font-family: sans-serif;
+	padding: 10px;
+	margin-top: -15%;
+}
+
+.fff {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: 50%;
+	height: 20%;
+	line-height: 5px;
+}
+
+.ggg {
+	display: flex;
+	flex-direction: column-reverse;
+	height: 300%;
+}
+
+.back {
+	font-family: sans-serif;
+	font-weight: bold;
+	text-decoration: line-through;
+	color: #69707d;
+}
+
+.fin {
+	display: flex;
+	flex-direction: row;
+}
+
+.more {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	width: 40%;
+	height: 60%;
+}
+
+.button {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	width: 60%;
+}
+
+.minus {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	width: 50%;
+	height: 95%;
+}
+
+.plus {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	width: 50%;
+	height: auto;
+}
+
+.bla {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	width: 10%;
+	height: 60%;
+}
+
+.add {
+	font-family: sans-serif;
+	font-weight: bold;
+}
+
+.button {
+	background-color: #ff7e1b;
+	border-radius: 12px;
+}
+
+.button:hover {
+	background-color: #ffab6a;
+}
+
+.minus:hover {
+	color: #ffab6a;
+}
+
+.plus:hover {
+	color: #ffab6a;
+}
